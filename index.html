@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice KANBAN Board</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+<header id="header">
+        <h2>
+        KANBAN Board to Practice Drag & Drop
+    </h2>
+</header>
+    <div id="wrapper">
+        <!-- first column -->
+      <div id="todo" class="container">
+        <h2>💡 Todo</h2>
+        <span class="line"></span>
+        <div class="column-wrapper">
+          <span class="draggable item" draggable="true">Draft a technical blog post explaining how DOM event delegation improves performance in large-scale interactive web applications.</span>
+          <span class="draggable item" draggable="true">Explore LangChain documentation and build a simple agent that can automate a multi-step workflow using external APIs.</span>
+          <span class="draggable item" draggable="true">Write comprehensive unit tests for Django REST API endpoints to ensure proper validation, error handling, and response structure.</span>
+          <span class="draggable item" draggable="true">Create PostgreSQL schema for user authentication, including hashed passwords, email verification tokens, and login attempt tracking.</span>
+          <span class="draggable item" draggable="true">Draft a technical blog post explaining how DOM event delegation improves performance in large-scale interactive web applications.</span>
+        </div>
+      </div>
+
+      <!-- second column -->
+      <div id="inprogress" class="container">
+        <h2 class="yellowgreen">⏳ In-progress</h2>
+        <span class="line"></span>
+        <div class="column-wrapper">
+          <span class="draggable item" draggable="true">Implementing React TypeScript components for the new dashboard with proper state management and error boundaries</span>
+          <span class="draggable item" draggable="true">Setting up CI/CD pipeline with GitHub Actions for automated testing and deployment to staging environment</span>
+          <span class="draggable item" draggable="true">Refactoring legacy jQuery code to modern vanilla JavaScript with ES6+ features and modular architecture</span>
+          <span class="draggable item" draggable="true">Debugging memory leak in Node.js microservice causing high CPU usage during peak traffic hours</span>
+          <span class="draggable item" draggable="true">Code review and testing API endpoints for user profile management with input validation and security checks</span>
+        </div>
+      </div>
+
+      <!-- third column -->
+      <div id="done" class="container">
+        <h2 class="green">✔ Done</h2>
+        <span class="line"></span>
+        <div class="column-wrapper">
+          <span class="draggable item" draggable="true">Successfully migrated user authentication from sessions to JWT tokens with refresh token rotation</span>
+          <span class="draggable item" draggable="true">Deployed responsive mobile-first design with CSS Grid and Flexbox, tested across all major browsers</span>
+          <span class="draggable item" draggable="true">Implemented Redis caching layer reducing database queries by 70% and improving page load times</span>
+          <span class="draggable item" draggable="true">Set up Docker containerization with multi-stage builds and optimized production images</span>
+          <span class="draggable item" draggable="true">Created comprehensive API documentation using Swagger/OpenAPI with interactive examples</span>
+          <span class="draggable item" draggable="true">Fixed critical security vulnerability in file upload feature with proper MIME type validation</span>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./script.js"></script>
+</html>
